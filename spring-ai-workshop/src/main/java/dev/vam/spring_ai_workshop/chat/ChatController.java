@@ -1,6 +1,7 @@
 package dev.vam.spring_ai_workshop.chat;
 
 import org.springframework.ai.chat.client.ChatClient;
+import org.springframework.ai.chat.model.ChatResponse;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -29,5 +30,13 @@ public class ChatController {
                 .stream()
                 .content()
                 .onErrorResume(ex -> Flux.just("\n[Stream error: " + ex.getMessage() + "]"));
+    }
+
+    @GetMapping("/joke")
+    public ChatResponse joke() {
+        return chatClient.prompt()
+                .user("Tell me a joke")
+                .call()
+                .chatResponse();
     }
 }
