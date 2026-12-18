@@ -1,0 +1,127 @@
+[
+    {
+        "company": "OpenAI",
+        "model": "GPT-4o",
+        "context_window_size": 128000
+    },
+    {
+        "company": "OpenAI",
+        "model": "GPT-4o mini",
+        "context_window_size": 128000
+    },
+    {
+        "company": "OpenAI",
+        "model": "o1-preview",
+        "context_window_size": 128000
+    },
+    {
+        "company": "OpenAI",
+        "model": "GPT-4.1",
+        "context_window_size": 1047576
+    },
+    {
+        "company": "Anthropic",
+        "model": "Claude Opus 4",
+        "context_window_size": 200000
+    },
+    {
+        "company": "Anthropic",
+        "model": "Claude Sonnet 4",
+        "context_window_size": 200000
+    },
+    {
+        "company": "Anthropic",
+        "model": "Claude 3.7 Sonnet",
+        "context_window_size": 200000
+    },
+    {
+        "company": "Google",
+        "model": "Gemini 2.5 Pro",
+        "context_window_size": 1000000
+    },
+    {
+        "company": "Google",
+        "model": "Gemini 2.5 Flash",
+        "context_window_size": 1000000
+    },
+    {
+        "company": "Google",
+        "model": "Gemini 2.0 Flash",
+        "context_window_size": 1000000
+    },
+    {
+        "company": "Meta AI",
+        "model": "Llama 3.1 405B",
+        "context_window_size": 128000
+    },
+    {
+        "company": "Meta AI",
+        "model": "Llama 3.1 70B",
+        "context_window_size": 128000
+    },
+    {
+        "company": "Meta AI",
+        "model": "Llama 3.1 8B",
+        "context_window_size": 128000
+    },
+    {
+        "company": "Databricks",
+        "model": "DBRX Instruct",
+        "context_window_size": 32000
+    },
+    {
+        "company": "AI21 Labs",
+        "model": "Jamba 1.5 Large",
+        "context_window_size": 256000
+    },
+    {
+        "company": "AI21 Labs",
+        "model": "Jamba 1.5 Mini",
+        "context_window_size": 256000
+    },
+    {
+        "company": "IBM",
+        "model": "Granite 3B/8B Long",
+        "context_window_size": 128000
+    },
+    {
+        "company": "Amazon AWS",
+        "model": "Amazon Nova Micro",
+        "context_window_size": 128000
+    },
+    {
+        "company": "Amazon AWS",
+        "model": "Amazon Nova Pro",
+        "context_window_size": 300000
+    },
+    {
+        "company": "Mistral AI",
+        "model": "Mistral Large",
+        "context_window_size": 128000
+    },
+    {
+        "company": "Mistral AI",
+        "model": "Codestral",
+        "context_window_size": 256000
+    },
+    {
+        "company": "Cohere",
+        "model": "Command R",
+        "context_window_size": 128000
+    },
+    {
+        "company": "Cohere",
+        "model": "Command R+",
+        "context_window_size": 128000
+    },
+    {
+        "company": "DeepSeek",
+        "model": "DeepSeek V3",
+        "context_window_size": 64000
+    },
+    {
+        "company": "DeepSeek",
+        "model": "DeepSeek R1",
+        "context_window_size": 64000
+    }
+]
