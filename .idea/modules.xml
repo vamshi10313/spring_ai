@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/spring-ai-workshop.iml" filepath="$PROJECT_DIR$/.idea/spring-ai-workshop.iml" />
+      <module fileurl="file://$PROJECT_DIR$/spring-ai-workshop/spring-ai-workshop.iml" filepath="$PROJECT_DIR$/spring-ai-workshop/spring-ai-workshop.iml" />
     </modules>
   </component>
 </project>
